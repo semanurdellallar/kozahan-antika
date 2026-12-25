@@ -9,7 +9,7 @@
 <body>
 
     <input type="checkbox" id="dil-sec" class="dil-kutusu" aria-label="Dil değiştir / Switch language">
- 
+
     <header class="ust-bant">
         <div class="logo">
             <span class="logo-baslik">Kozahan Antika</span>
@@ -18,7 +18,7 @@
                 <span class="en">Antiques & Curios</span>
             </span>
         </div>
- 
+
         <nav class="menu" aria-label="Ana menü">
             <a href="#urunler">
                 <span class="tr">Ürünler</span>
@@ -33,13 +33,13 @@
                 <span class="en">Contact</span>
             </a>
         </nav>
- 
+
         <label for="dil-sec" class="dil-dugme" title="Dil / Language" role="button" tabindex="0">
             <span class="tr">EN</span>
             <span class="en">TR</span>
         </label>
     </header>
- 
+
     <section class="hero">
         <div class="hero-icerik">
             <h1>
@@ -58,7 +58,7 @@
     </section>
 
     <div class="ana-konteyner" id="urunler">
-        
+
         <aside class="sidebar">
             <div class="sidebar-kutu arama-kutusu">
                 <input type="text" placeholder="Koleksiyonda ara... / Search..." aria-label="Koleksiyonda ara">
@@ -254,73 +254,100 @@
             </div>
 
             <section class="kartlar">
-                <div class="kart">
+                <article class="kart">
                     <div class="kart-gorsel">
                         <img src="images/bursa-gugum.jpg" alt="Bakır Güğüm">
                     </div>
                     <div class="kart-bilgi">
-                        <h3>Bakır Güğüm</h3>
-                        <p>19. yy · Copper ewer, 19th c.</p>
+                        <h4>Bakır Güğüm</h4>
+                        <p class="kart-aciklama">19. yy · Copper ewer, 19th c.</p>
                         <p class="fiyat">4.500 TL</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="kart">
+                <article class="kart">
                     <div class="kart-gorsel">
                         <img src="images/duvar-saati.jpg" alt="Duvar Saati">
                     </div>
                     <div class="kart-bilgi">
-                        <h3>Duvar Saati</h3>
-                        <p>1920'ler · Wall clock, 1920s</p>
+                        <h4>Duvar Saati</h4>
+                        <p class="kart-aciklama">1920'ler · Wall clock, 1920s</p>
                         <p class="fiyat">7.800 TL</p>
                     </div>
-                </div>
+                </article>
 
-                <div class="kart">
+                <article class="kart">
                     <div class="kart-gorsel">
                         <img src="images/bursa-gravuru.jpg" alt="Bursa Gravürü">
                     </div>
                     <div class="kart-bilgi">
-                        <h3>Bursa Gravürü</h3>
-                        <p>1880 · Bursa engraving, 1880</p>
+                        <h4>Bursa Gravürü</h4>
+                        <p class="kart-aciklama">1880 · Bursa engraving, 1880</p>
                         <p class="fiyat">
                             <span class="tr">Fiyat sorunuz</span>
                             <span class="en">Price on request</span>
                         </p>
                     </div>
-                </div>
+                </article>
 
-                <div class="kart">
+                <article class="kart">
                     <div class="kart-gorsel">
                         <img src="images/lambali-radyo.jpg" alt="Lambalı Radyo">
                     </div>
                     <div class="kart-bilgi">
-                        <h3>Lambalı Radyo</h3>
-                        <p>1950'ler · Valve radio, 1950s</p>
+                        <h4>Lambalı Radyo</h4>
+                        <p class="kart-aciklama">1950'ler · Valve radio, 1950s</p>
                         <p class="fiyat">3.200 TL</p>
                     </div>
+                </article>
+            </section>
+
+            <section id="hakkimizda" class="biz-kimiz">
+                <div class="biz-kimiz-icerik">
+                    <h3>
+                        <span class="tr">Biz Kimiz</span>
+                        <span class="en">About Us</span>
+                    </h3>
+                    <p>
+                        <span class="tr">Bursa Koza Han'da 30 yıldır Osmanlı dönemi bakır işçiliği, saatler, gravürler ve koleksiyonluk eserlerle hizmet veriyoruz.</span>
+                        <span class="en">For 30 years in Bursa Koza Han, we have served collectors with Ottoman copperware, clocks, engravings and antiques.</span>
+                    </p>
                 </div>
             </section>
 
-            <section class="biz-kimiz" id="hakkimizda">
-                <div class="biz-kimiz-icerik">
-                    <h3>
-                        <span class="tr">Biz Kimiz? — Tarihin Kalbinde Bir Yaşam Kültürü</span>
-                        <span class="en">Who We Are? — A Culture of Living in the Heart of History</span>
-                    </h3>
-                    <p>
-                        <span class="tr">Bursa'nın tarihi kalbi Koza Han'da otuz yılı aşkın süredir faaliyet gösteren Kozahan Antika; Osmanlı dönemine ait el işçiliği bakır eserlerden nadide saatlere, dönem gravürlerinden antika radyolara kadar geçmişin izlerini bugüne taşıyor. Ahmet Bulut öncülüğünde yürütülen koleksiyonculuk serüvenimiz, her bir eserin ruhunu koruyarak onları yeni sahipleriyle buluşturmayı amaçlar.</span>
-                        <span class="en">Operating for over thirty years in Koza Han, the historical heart of Bursa, Kozahan Antika carries the traces of the past into the present, ranging from handcrafted Ottoman copper works to rare clocks, period engravings, and vintage radios. Led by Ahmet Bulut, our collection journey aims to unite each artifact with its new owners while preserving its unique soul.</span>
-                    </p>
-                </div>
+            <section id="iletisim" class="iletisim-bolumu" aria-labelledby="iletisim-baslik">
+                <h2 id="iletisim-baslik">İletişim ve Ekspertiz</h2>
+                <form class="iletisim-formu" action="#" method="post" novalidate>
+                    <div class="form-alan">
+                        <label for="ad-soyad">Ad Soyad</label>
+                        <input id="ad-soyad" name="ad_soyad" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="form-alan">
+                        <label for="eposta">E-posta</label>
+                        <input id="eposta" name="eposta" type="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-alan">
+                        <label for="konu">Konu</label>
+                        <select id="konu" name="konu">
+                            <option value="ekspertiz">Ekspertiz Talebi</option>
+                            <option value="muzayede">Müzayede Sorusu</option>
+                            <option value="genel">Genel</option>
+                        </select>
+                    </div>
+                    <div class="form-alan">
+                        <label for="mesaj">Mesaj</label>
+                        <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="iletisim-gonder">Gönder</button>
+                </form>
             </section>
         </main>
     </div>
 
-    <footer class="site-footer" id="iletisim">
+    <footer class="site-footer">
         <div class="footer-content">
-            <p>© 2026 Kozahan Antika. Tüm hakları saklıdır.</p>
-            <p>Ahmet Bulut, antikacı - Koza Han / Bursa</p>
+            <p>Koza Han Çarşısı, Osmangazi / Bursa</p>
+            <p>Kozahan Antika</p>
         </div>
     </footer>
 

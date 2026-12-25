@@ -1,6 +1,9 @@
+.koleksiyon-vitrin {
+    margin: 30px 0;
+}
 
 .kartlar-baslik {
-    margin: 30px 0 15px 0;
+    margin: 0 0 15px 0;
     color: #3b2314;
 }
 
@@ -11,15 +14,13 @@
     }
 
 .kartlar {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
     padding: 0;
-    margin-bottom: 30px;
 }
 
 .kart {
-    flex: 1 1 220px;
     background-color: #ffffff;
     border: 2px solid #c89d55;
     border-radius: 10px;
@@ -30,7 +31,7 @@
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-<<<<<<< Updated upstream
+
     .kart:hover {
         transform: translateY(-3px);
         box-shadow: 0 6px 15px rgba(59, 35, 20, 0.14);
@@ -38,7 +39,8 @@
 
 .kart-gorsel {
     width: 100%;
-    height: 140px;
+    height: 160px;
+    margin: 0;
     background-color: #f7f3ed;
     border-bottom: 1px solid #e2d5c1;
     overflow: hidden;
@@ -61,13 +63,13 @@
     flex: 1;
 }
 
-    .kart-bilgi h3 {
+    .kart-bilgi h4 {
         font-size: 16px;
         color: #3b2314;
         margin-bottom: 5px;
     }
 
-    .kart-bilgi p {
+    .kart-bilgi .kart-aciklama {
         font-size: 13px;
         color: #6b5b4f;
         margin-bottom: 10px;
@@ -79,7 +81,6 @@
         font-size: 15px;
         margin-top: auto;
     }
-=======
 .fiyat {
     font-weight: bold;
     color: #3b2314;
@@ -213,4 +214,68 @@
     background-color: #c89d55;
     color: #3b2314;
 }
->>>>>>> Stashed changes
+
+.iletisim-bolumu {
+  max-width: 720px;
+  margin: 48px auto;
+  padding: 24px;
+  background-color: var(--kart-zemin);
+  color: var(--metin);
+  font-family: var(--yazi-govde);
+  border: 1px solid var(--ana);
+}
+
+.iletisim-bolumu h2 {
+  font-family: var(--yazi-baslik);
+  color: var(--ana);
+  margin-bottom: 16px;
+}
+
+.iletisim-formu {
+  display: grid;
+  gap: 16px;
+}
+
+.form-alan {
+  display: grid;
+  gap: 6px;
+}
+
+.form-alan label {
+  font-weight: 600;
+  color: var(--metin);
+}
+
+.form-alan input,
+.form-alan select,
+.form-alan textarea {
+  width: 100%;
+  padding: 12px;
+  font-family: var(--yazi-govde);
+  font-size: 1rem;
+  color: var(--metin);
+  background-color: var(--zemin);
+  border: 1px solid var(--ana);
+}
+
+.iletisim-gonder {
+  justify-self: start;
+  padding: 12px 24px;
+  font-family: var(--yazi-govde);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--zemin);
+  background-color: var(--ana);
+  border: 2px solid var(--ana);
+  cursor: pointer;
+}
+
+.iletisim-gonder:hover {
+  background-color: var(--vurgu);
+  border-color: var(--vurgu);
+}
+
+.iletisim-bolumu :is(input, select, textarea, button):focus-visible {
+  outline: 3px solid var(--vurgu);
+  outline-offset: 2px;
+}
