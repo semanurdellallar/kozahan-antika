@@ -47,10 +47,11 @@ masaüstü erişilebilirlik: 87
 | `outline: none` odak kaybı | Klavye gezinmesinde aktif alan görünmez | `:focus-visible` ile `3px` `--vurgu` çerçeve eklendi |
 | Açık zemin üzerinde düşük kontrastlı buton | Okunabilirlik düşer | `--ana` zemin ve `--zemin` metin kontrastı ile güncellendi |
 
+
 ## Figma Ana Sayfa Tasarımı
 
 - **Figma Bağlantısı:** [Kozahan Antika - Ana Sayfa Tasarımı](https://www.figma.com/proto/TJTfbLFQvLqH2QCHpwh1c5/kozahan-antika?node-id=1-5&p=f&t=wHdSV57eUiowdlUK-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
 
 | Figma Tasarımı | Canlı HTML/CSS Sayfası |
 | :---: | :---: |
-| ![Figma Kartlar Tasarımı](screenshots/figma-kartlar.png) | ![Kodlanmış Kartlar Bölümü](screenshots/kod-kartlar.png) |
+| ![Figma Kartlar Tasarımı](figma-kartlar.png) | ![Kodlanmış Kartlar Bölümü](kod-kartlar.png) |
